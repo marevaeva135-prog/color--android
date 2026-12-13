@@ -1,0 +1,19 @@
+{
+  "name": "Colorê - Um Mundo de Arte",
+  "short_name": "Colorê",
+  "description": "Um mundo de arte, cores e brincadeiras para crianças.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF5FA",
+  "theme_color": "#F5A6C8",
+  "icons": [
+    {
+      "src": "./icone-colore.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
